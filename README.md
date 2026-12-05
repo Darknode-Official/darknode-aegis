@@ -70,5 +70,5 @@ Use only on systems you own or have explicit written authorization to test. AEGI
 
 ## License
 
-Copyright (c) 2026 Darknode-Official (Manav Prasad). All rights reserved.
+Copyright (c) 2026 Darknode. All rights reserved.
 Source-available for learning only. Redistribution prohibited. See LICENSE.
